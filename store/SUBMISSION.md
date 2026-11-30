@@ -1,10 +1,11 @@
 # Store submission checklist — Chrome Web Store / Microsoft Edge Add-ons
 
-Version 0.2.3 is prepared for submission (not uploaded). Version 0.2.2 was published in the
-Chrome Web Store on 2026-11-25 (public listing updated 2026-11-25). 0.2.1 was published on
-2026-11-25 and is superseded; 0.2.0 was published on 2026-11-24 and is also superseded.
-Microsoft Edge Add-ons was not submitted. See the status section below. The checklist
-documents the preparation and remaining external actions of the project owner.
+Version 0.2.3 was submitted for review on 2026-11-30; 0.2.2 remains published. 0.2.2 was
+published in the Chrome Web Store on 2026-11-25 (public listing updated 2026-11-25). 0.2.1
+was published on 2026-11-25 and is superseded; 0.2.0 was published on 2026-11-24 and is
+also superseded. Microsoft Edge Add-ons was not submitted. See the status section below.
+The checklist documents the preparation and remaining external actions of the project
+owner.
 
 ## Update 0.2.3 (2026-11-30)
 
@@ -15,8 +16,8 @@ documents the preparation and remaining external actions of the project owner.
   unchanged.
 - **Package**: `store/packages/DocsMaskedRelay-0.2.3-chrome-webstore.zip`
   (built from `extension/` as `.output/docs-masked-relay-0.2.3-chrome.zip`).
-- **Status**: **prepared for submission**. Not uploaded. 0.2.2 remains published until the
-  0.2.3 review completes and the owner publishes.
+- **Status**: **submitted for review on 2026-11-30**; dashboard status
+  `Ожидает рассмотрения` (draft 0.2.3; published 0.2.2 remains live).
 
 ## Update 0.2.2 (2026-11-25)
 
