@@ -1,4 +1,4 @@
-# Пакет для Chrome Web Store — DocsMasked Relay 0.2.2
+# Пакет для Chrome Web Store — DocsMasked Relay 0.2.3
 
 Готовый архив для загрузки в Chrome Web Store. Публикация не выполнялась и не входит в
 задачу: загружает, отправляет на проверку и публикует владелец проекта.
@@ -7,12 +7,12 @@
 
 | Параметр | Значение |
 | --- | --- |
-| Путь | `store/packages/DocsMaskedRelay-0.2.2-chrome-webstore.zip` |
-| Размер | 5 996 396 байт (5,72 МиБ) |
-| SHA256 | `aa81f1d5281a3906f2e0a58ab915f317c56db77c69e9192f32509349ce364428` |
-| Версия | 0.2.2 |
+| Путь | `store/packages/DocsMaskedRelay-0.2.3-chrome-webstore.zip` |
+| Размер | 5 996 515 байт (5,72 МиБ) |
+| SHA256 | `d3bfcb6098dc86de162389862375a4923b455005bdaa60aa6277c6d4df1a43d9` |
+| Версия | 0.2.3 |
 | Файлов внутри | 52 |
-| Размер распакованного | 15 797 859 байт |
+| Размер распакованного | 15 797 975 байт |
 
 SHA256 и размер также записаны в `store/packages/SHA256SUMS`. Проверка целостности:
 
@@ -29,6 +29,7 @@ sha256sum -c SHA256SUMS
 
 | Версия | Файл | Размер | SHA256 | Статус |
 | --- | --- | --- | --- | --- |
+| 0.2.3 | `DocsMaskedRelay-0.2.3-chrome-webstore.zip` | 5 996 515 байт | `d3bfcb6098dc86de162389862375a4923b455005bdaa60aa6277c6d4df1a43d9` | подготовлен к отправке 2026-11-30 |
 | 0.2.2 | `DocsMaskedRelay-0.2.2-chrome-webstore.zip` | 5 996 396 байт | `aa81f1d5281a3906f2e0a58ab915f317c56db77c69e9192f32509349ce364428` | опубликован 2026-11-25 |
 | 0.2.1 | `DocsMaskedRelay-0.2.1-chrome-webstore.zip` | 5 994 373 байт | `aa70edb0c7c60353f6e9638a2c712e28939fbec54e6d1b03fd2e590bd009c6db` | опубликован 2026-11-25 |
 | 0.2.0 | `DocsMaskedRelay-0.2.0-chrome-webstore.zip` | 5 993 985 байт | `6ff5fd9da50cbd068e35e6aa95eb084d22ddebfd17a69626fe70189852f385a1` | опубликован 2026-11-24, заменён 0.2.1 |
@@ -37,7 +38,7 @@ sha256sum -c SHA256SUMS
 
 Загружать в Chrome Web Store нужно **именно этот ZIP**:
 
-`DocsMaskedRelay-0.2.2-chrome-webstore.zip`
+`DocsMaskedRelay-0.2.3-chrome-webstore.zip`
 
 Не загружать:
 
@@ -47,8 +48,9 @@ sha256sum -c SHA256SUMS
 
 ## Проверка пакета (выполнена)
 
-- `manifest.json` лежит в корне архива, `"version": "0.2.2"`, Manifest V3, разрешения не
-  изменились: `storage`, `unlimitedStorage`, `offscreen`.
+- `manifest.json` лежит в корне архива, `"version": "0.2.3"`, Manifest V3, разрешения не
+  изменились: `storage`, `unlimitedStorage`, `offscreen`. `description` — русская строка
+  из манифеста (116 символов), она же станет краткой сводкой в Chrome Web Store.
 - 52 файла; совпадает с текущей сборкой `.output/chrome-mv3`.
 - Нет `.map`, `.ts`, `.tsx`, `.pem`, `.crx`, `node_modules`, тестов/спеков, `.env` и
   исходных карт.
@@ -62,8 +64,8 @@ sha256sum -c SHA256SUMS
   `bd29837466dcf579ce2c8032a7ba247640b16cb58d3090abf48dc77a290ae804`.
 
 Пакет собран из текущего исходного кода командами `bun run build` и `bun run zip` в
-`extension/`, версия 0.2.2. ZIP не коммитится: его нужно собрать локально и при
-необходимости переименовать в `DocsMaskedRelay-0.2.2-chrome-webstore.zip` перед загрузкой
+`extension/`, версия 0.2.3. ZIP не коммитится: его нужно собрать локально и при
+необходимости переименовать в `DocsMaskedRelay-0.2.3-chrome-webstore.zip` перед загрузкой
 в магазин.
 
 ## Чек-лист Chrome Web Store
@@ -71,8 +73,8 @@ sha256sum -c SHA256SUMS
 1. **Аккаунт:** Chrome Web Store Developer Dashboard, подтверждённый контактный email,
    2FA, регистрационный сбор (исторически 5 USD; проверить актуальную сумму).
 2. **Новый элемент:** Dashboard → New item → загрузить
-   `DocsMaskedRelay-0.2.2-chrome-webstore.zip`. Убедиться, что dashboard показывает
-   версию 0.2.2, название и описание.
+   `DocsMaskedRelay-0.2.3-chrome-webstore.zip`. Убедиться, что dashboard показывает
+   версию 0.2.3, название и описание.
 3. **Листинг:** тексты брать из `store/chrome-listing.md` — название, краткое и полное
    описание, категория, обоснование разрешений, ответы о данных. Там остаются
    placeholder-ы, которые заполняет владелец.

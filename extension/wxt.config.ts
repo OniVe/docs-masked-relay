@@ -51,7 +51,7 @@ export default defineConfig({
   manifest: {
     name: 'DocsMasked Relay',
     description:
-      'Local PII anonymization for ChatGPT uploads/downloads. Original PII stays on your device.',
+      'Локально обезличивает файлы для ChatGPT и возвращает исходные значения при скачивании. Для юристов, бухгалтеров, HR.',
     icons: {
       16: 'icon/16.png',
       32: 'icon/32.png',

@@ -1,10 +1,22 @@
 # Store submission checklist — Chrome Web Store / Microsoft Edge Add-ons
 
-Version 0.2.2 was published in the Chrome Web Store on 2026-11-25 (public listing updated
-2026-11-25). 0.2.1 was published on 2026-11-25 and is superseded; 0.2.0 was published on
-2026-11-24 and is also superseded. Microsoft Edge Add-ons was not submitted. See the status
-section below. The checklist documents the preparation and remaining external actions of
-the project owner.
+Version 0.2.3 is prepared for submission (not uploaded). Version 0.2.2 was published in the
+Chrome Web Store on 2026-11-25 (public listing updated 2026-11-25). 0.2.1 was published on
+2026-11-25 and is superseded; 0.2.0 was published on 2026-11-24 and is also superseded.
+Microsoft Edge Add-ons was not submitted. See the status section below. The checklist
+documents the preparation and remaining external actions of the project owner.
+
+## Update 0.2.3 (2026-11-30)
+
+- **Change**: manifest `description` localized to Russian so the Chrome Web Store short
+  summary ("Сводные данные из пакета", read-only) becomes Russian:
+  `Локально обезличивает файлы для ChatGPT и возвращает исходные значения при скачивании. Для юристов, бухгалтеров, HR.`
+  (116 characters). No functional code changes; permissions and privacy content are
+  unchanged.
+- **Package**: `store/packages/DocsMaskedRelay-0.2.3-chrome-webstore.zip`
+  (built from `extension/` as `.output/docs-masked-relay-0.2.3-chrome.zip`).
+- **Status**: **prepared for submission**. Not uploaded. 0.2.2 remains published until the
+  0.2.3 review completes and the owner publishes.
 
 ## Update 0.2.2 (2026-11-25)
 
@@ -78,11 +90,11 @@ bun run zip
 
 Expected:
 
-- `.output/chrome-mv3/manifest.json`: `"version": "0.2.2"`, description
-  `Local PII anonymization for ChatGPT uploads/downloads. Original PII stays on your device.`
+- `.output/chrome-mv3/manifest.json`: `"version": "0.2.3"`, description
+  `Локально обезличивает файлы для ChatGPT и возвращает исходные значения при скачивании. Для юристов, бухгалтеров, HR.`
 - `.output/chrome-mv3` contains `manifest.json` at its root, background service worker,
   popup/options, content scripts, `offscreen.html`, WASM/worker assets and icons.
-- `.output/docs-masked-relay-0.2.2-chrome.zip` exists.
+- `.output/docs-masked-relay-0.2.3-chrome.zip` exists.
 - No `dist/`, `.output/` or secrets are committed.
 
 Quick manifest check:
@@ -112,8 +124,8 @@ screenshots.
 ## 2. Chrome Web Store — step by step
 
 1. Open the Chrome Web Store Developer Dashboard → **New item**.
-2. Upload `.output/docs-masked-relay-0.2.2-chrome.zip`. Confirm the dashboard shows
-   version 0.2.2 and the expected name/description.
+2. Upload `.output/docs-masked-relay-0.2.3-chrome.zip`. Confirm the dashboard shows
+   version 0.2.3 and the expected name/description.
 3. **Store listing**:
    - Name, short description, full description, category — from `store/chrome-listing.md`.
    - Language: **Russian (ru)** — listing copy, screenshots and UI are Russian.
@@ -141,7 +153,7 @@ screenshots.
 ## 3. Microsoft Edge Add-ons — step by step
 
 1. Open Partner Center → Microsoft Edge → **New extension**.
-2. Upload the same `docs-masked-relay-0.2.0-chrome.zip` (Chromium MV3). Confirm manifest,
+2. Upload the same `docs-masked-relay-0.2.3-chrome.zip` (Chromium MV3). Confirm manifest,
    version and permissions in the dashboard.
 3. **Listing**: language **Russian (ru)**; use `store/edge-listing.md` — same name,
    description, category, icon and Russian-language screenshots. If the dashboard requires
@@ -160,7 +172,7 @@ screenshots.
 | Item | Value |
 | --- | --- |
 | Manifest version | 3 |
-| Extension version | 0.2.2 |
+| Extension version | 0.2.3 |
 | Permissions | `storage`, `unlimitedStorage`, `offscreen` |
 | Host permissions | `https://chatgpt.com/*`, `https://chat.openai.com/*`, `https://*.oaiusercontent.com/*` |
 | Content scripts | MAIN + ISOLATED, only `chatgpt.com` / `chat.openai.com` |
@@ -174,8 +186,8 @@ screenshots.
 
 Ready:
 
-- [x] Manifest description corrected (no "data never leaves the device" claim).
-- [x] Version bumped to 0.2.2.
+- [x] Manifest description localized to Russian for 0.2.3 (no keyword list).
+- [x] Version bumped to 0.2.3.
 - [x] Privacy policy updated with Limited Use statement, Edge section, transfer/retention/
       deletion details.
 - [x] Standalone HTTPS-ready privacy page.
@@ -190,6 +202,7 @@ Deferred / external:
 - [ ] Hosting and public privacy-policy URL (owner).
 - [ ] Support contact (`[PUBLIC CONTACT]`) and website/support URL (owner).
 - [x] Chrome Web Store upload, review, and publish — 0.2.2 published 2026-11-25.
+- [ ] Chrome Web Store upload, review, and publish — 0.2.3 prepared for submission.
 - [ ] Microsoft Edge Add-ons submission and certification.
 - [ ] Safari/macOS track: Xcode wrapper, signing, notarization, App Store — separate track,
       not part of this package.
