@@ -25,7 +25,9 @@ the project owner.
 - **Listing update (2026-11-28)**: website set to
   `https://onive.github.io/docs-masked-relay/store/ru.html`; full description replaced with
   the landing-page positioning text; short summary unchanged (package-derived, read-only).
-  Submitted for review; dashboard status: `Ожидает рассмотрения`.
+  **Published 2026-11-29**: the public Chrome Web Store listing shows the new full
+  description and `Updated November 29, 2026`. The dashboard check on 2026-11-30 required
+  Google re-authentication, so public-listing evidence is authoritative.
 
 Current package facts are recorded in `store/packages/README.md`.
 
