@@ -1,11 +1,12 @@
 # Store submission checklist — Chrome Web Store / Microsoft Edge Add-ons
 
-Version 0.2.3 was submitted for review on 2026-11-30; 0.2.2 remains published. 0.2.2 was
-published in the Chrome Web Store on 2026-11-25 (public listing updated 2026-11-25). 0.2.1
-was published on 2026-11-25 and is superseded; 0.2.0 was published on 2026-11-24 and is
-also superseded. Microsoft Edge Add-ons was not submitted. See the status section below.
-The checklist documents the preparation and remaining external actions of the project
-owner.
+Version 0.2.3 was published in the Chrome Web Store on 2026-11-30; 0.2.2 (published
+2026-11-25) is superseded. The public listing shows version 0.2.3, the Russian 116-char
+summary and `Updated November 30, 2026`; the dashboard check on 2026-12-01 required Google
+re-authentication. 0.2.1 was published on 2026-11-25 and is superseded; 0.2.0 was
+published on 2026-11-24 and is also superseded. Microsoft Edge Add-ons was not submitted.
+See the status section below. The checklist documents the preparation and remaining
+external actions of the project owner.
 
 ## Update 0.2.3 (2026-11-30)
 
@@ -16,8 +17,10 @@ owner.
   unchanged.
 - **Package**: `store/packages/DocsMaskedRelay-0.2.3-chrome-webstore.zip`
   (built from `extension/` as `.output/docs-masked-relay-0.2.3-chrome.zip`).
-- **Status**: **submitted for review on 2026-11-30**; dashboard status
-  `Ожидает рассмотрения` (draft 0.2.3; published 0.2.2 remains live).
+- **Status**: **published 2026-11-30**. The public Chrome Web Store listing shows version
+  0.2.3 with the Russian 116-char summary and `Updated November 30, 2026`. The dashboard
+  check on 2026-12-01 required Google re-authentication, so the public-listing observation
+  is the evidence of record.
 
 ## Update 0.2.2 (2026-11-25)
 
@@ -203,7 +206,7 @@ Deferred / external:
 - [ ] Hosting and public privacy-policy URL (owner).
 - [ ] Support contact (`[PUBLIC CONTACT]`) and website/support URL (owner).
 - [x] Chrome Web Store upload, review, and publish — 0.2.2 published 2026-11-25.
-- [ ] Chrome Web Store upload, review, and publish — 0.2.3 prepared for submission.
+- [x] Chrome Web Store upload, review, and publish — 0.2.3 published 2026-11-30.
 - [ ] Microsoft Edge Add-ons submission and certification.
 - [ ] Safari/macOS track: Xcode wrapper, signing, notarization, App Store — separate track,
       not part of this package.
